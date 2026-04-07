@@ -1,0 +1,13 @@
+Version control is a system thst records changes to file over time, enabling developers to track modifications, revert to previous state, and collaborate efficiently without overwritting each others work.
+
+-> Manage source code.
+-> Ensure traceability.
+-> Maintain a complete history of project evolution.
+
+3 Types of version control system:
+
+1. Local VCs:- Stores changes in a local database ex. RCS (Revision Control System)
+2. Centralized VCs:- Uses one central server to store all versions of the file ex. SVN (Subversion)
+3. Distributed VCs:- Every developer has a full copy of the repository, includig its complete history on their local machine ex. GIT
+
+
